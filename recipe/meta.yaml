@@ -1,5 +1,5 @@
 {% set name = "machinevision-toolbox-python" %}
-{% set version = "2.4.1" %}
+{% set version = "2.5.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-    sha256: 616af0211f712d7d11211b1086fbd6ebb7ecf56fdf5073a716346012473f698d
+    sha256: 3228fac495f81a7ac5398447e7169007f648676eaca4e9fcd3dbb4b46d967b9c
 
 build:
   noarch: python
